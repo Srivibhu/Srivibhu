@@ -86,11 +86,3 @@ Next.js | React Native | Flask | OpenCV | Firebase | PostgreSQL | Vercel
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=Srivibhu&background=0D1117&stroke=30363D&ring=EF3E5C&fire=EF3E5C&currStreakNum=B5C0D3&sideNums=B5C0D3&currStreakLabel=EF3E5C&sideLabels=B5C0D3&dates=8B949E&hide_border=true" alt="GitHub streak" />
 </div>
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Srivibhu&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Srivibhu&bg_color=050812&color=B5C0D3&line=EF3E5C&point=9AB7FF&area=true&area_color=EF3E5C&hide_border=true" alt="Contribution graph" />
-</div>
