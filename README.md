@@ -8,7 +8,7 @@
 
 **Professional links**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-srivibhuportfolio.vercel.app-EF3E5C?style=for-the-badge&logo=vercel&logoColor=white)](https://srivibhuportfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-srivibhu--site.vercel.app-EF3E5C?style=for-the-badge&logo=vercel&logoColor=white)](https://srivibhu-site.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Srivibhu_Ponakala-EF3E5C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srivibhuponakala)
 
 **Security platforms**
